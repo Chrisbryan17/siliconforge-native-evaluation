@@ -1,0 +1,46 @@
+{
+  "private_source_archive_sha256": "d3dab1efa51df39165a1ce8276772f01e3e67e6cf00caa06483decb4a37467e9",
+  "files": {
+    "bdd.py": {
+      "sha256": "dde976b79025346246addcee66fa60712ad7f6bfd6a148f6c6409e7a3e9dd722",
+      "origin": "siliconforge-v13-compact/bdd.py",
+      "exact": true
+    },
+    "circuit.py": {
+      "sha256": "e6f96f0bbf7ade83ff1b21b56794d3624911b17a272c7762d990396aa3ce9980",
+      "origin": "siliconforge-v13-compact/circuit.py",
+      "exact": true
+    },
+    "core.py": {
+      "sha256": "7039508071138c4f9911383aba44607627347a639a73bd0bd634eb28dd447eb4",
+      "origin": "siliconforge-v13-compact/core.py",
+      "exact": true
+    },
+    "curriculum.py": {
+      "sha256": "955b442589970f0126ea7d3af84fa8ab0220368b70b0e26473daef7327473be6",
+      "origin": "siliconforge-v13-compact/curriculum.py",
+      "exact": true
+    },
+    "dictionary.hpp": {
+      "sha256": "67ef4ac82d187cd99aa43899d0e91035c474736dec4d8451c2a01e8cadbb1687",
+      "origin": "siliconforge-v13-compact/dictionary.hpp",
+      "exact": true
+    },
+    "fused.py": {
+      "sha256": "1a416ffed8e46471811d5682eccc555968856ac6952745a144fba93480e91a2a",
+      "origin": "siliconforge-v13-compact/fused.py",
+      "exact": true
+    },
+    "native_core.cpp": {
+      "sha256": "66e96db10f0f26ce5c4c330b39a31c2dbe482e87e2ce827771ecad59f698fb77",
+      "origin": "siliconforge-v13-compact/native_core.cpp",
+      "exact": true
+    },
+    "verify_trace.py": {
+      "sha256": "0ad5ae025d38ae241d5256092303cd03aa49881fa91d6bcb6416eb3ebb04caf7",
+      "origin": "siliconforge-v13-compact/verify_trace.py",
+      "exact": true
+    }
+  },
+  "new_demo": "smoke_demo.py"
+}

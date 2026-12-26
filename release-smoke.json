@@ -1,0 +1,8 @@
+{
+  "fixture_count": 3,
+  "control_count": 17,
+  "episodes": 51,
+  "exact_transition_replays": 408,
+  "wrong_output_rejections": 3,
+  "scope": "new synthetic source-only smoke, not historical heldout or learned model"
+}
